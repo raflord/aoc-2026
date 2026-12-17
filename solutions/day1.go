@@ -1,4 +1,4 @@
-package main
+package solutions
 
 import (
 	"bufio"
@@ -13,7 +13,7 @@ type kv struct {
 	Value int
 }
 
-func ReadFile(filepath string) []int {
+func ReadFile1(filepath string) []int {
 	file, err := os.Open(filepath)
 	if err != nil {
 		panic(err)
@@ -41,8 +41,8 @@ func ReadFile(filepath string) []int {
 	return values
 }
 
-func main() {
-	values := ReadFile("./day1.txt")
+func Day1() {
+	values := ReadFile1("files/day1")
 
 	m := map[int]int{}
 	var top []kv
